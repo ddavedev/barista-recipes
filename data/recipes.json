@@ -1,5 +1,30 @@
 [
   {
+    "id": "espresso",
+    "name": "Americano",
+    "cat": "hot",
+    "time": "3 min",
+    "desc": "Bold espresso lengthened with hot water.",
+    "ing": [
+      [
+        "",
+        "17 g: Coffee Beans"
+      ],
+      [
+        "",
+        "Approximate: Hot water"
+      ]
+    ],
+    "steps": [
+      "Add enough hot water to the cup.",
+      "17 grams of ground coffee beans.",
+      "Pressure press.",
+      "Insert the portafilter into the machine.",
+      "Select 2 shots.",
+      "Pour the espresso over the top (Ask if one shot or two)."
+    ]
+  },
+  {
     "id": "biscoff-latte-mxvx2fas",
     "name": "Biscoff Latte",
     "cat": "iced",
@@ -215,29 +240,6 @@
       "Steam 150 ml milk with extra air for a thicker foam.",
       "Pour so the cup ends up about one-third foam.",
       "Serve right away."
-    ]
-  },
-  {
-    "id": "espresso",
-    "name": "Espresso",
-    "cat": "hot",
-    "time": "1 min",
-    "desc": "The base of every drink on the menu.",
-    "ing": [
-      [
-        "18 g",
-        "Ground espresso"
-      ],
-      [
-        "36 g",
-        "Liquid espresso out"
-      ]
-    ],
-    "steps": [
-      "Grind 18 g of coffee fine and dose into the portafilter.",
-      "Distribute and tamp level with firm, even pressure.",
-      "Lock in and start the shot right away.",
-      "Pull for 25–30 seconds until you reach 36 g in the cup."
     ]
   },
   {
