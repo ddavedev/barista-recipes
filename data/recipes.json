@@ -69,6 +69,48 @@
     ]
   },
   {
+    "id": "hazelnut-latte-mxvwqcgy",
+    "name": "Hazelnut Latte",
+    "cat": "iced",
+    "time": "3 mins",
+    "desc": "Espresso and milk with a sweet, nutty hazelnut flavor.",
+    "ing": [
+      [
+        "2 Pumps",
+        "Hazelnut syrup"
+      ],
+      [
+        "10 g",
+        "Chocolate sauce"
+      ],
+      [
+        "17 g",
+        "Coffee Beans"
+      ],
+      [
+        "Approximate",
+        "Cold milk"
+      ],
+      [
+        "Approximate",
+        "Ice"
+      ]
+    ],
+    "steps": [
+      "Add enough ice to the cup.",
+      "Add enough milk to the cup.",
+      "17grams of ground coffee beans.",
+      "Pressure press.",
+      "Insert the portafilter into the machine.",
+      "Ask if 1 or 2 shots (default is 1 shot).",
+      "Pump the hazelnut syrup into the decanter.",
+      "Add 10g of Chocolate sauce.",
+      "Pour the espresso into the decanter, then froth.",
+      "Pour the mixture over the top.",
+      "Add cold foam."
+    ]
+  },
+  {
     "id": "iced-americano",
     "name": "Iced Americano",
     "cat": "iced",
