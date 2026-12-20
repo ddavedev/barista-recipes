@@ -1,7 +1,7 @@
 /* ===== EDIT THESE ===== */
 const CFG = {
   shop: "Yellow Cup Cafe",          // shop name shown in the header
-  owner: "d.deyb",   // GitHub user or org that owns the repo
+  owner: "ddavedev",   // GitHub user or org that owns the repo
   repo: "barista-recipes",         // repository name
   branch: "main",
   path: "data/recipes.json"
