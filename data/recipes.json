@@ -1,20 +1,167 @@
 [
- {"id":"espresso","name":"Espresso","cat":"hot","time":"1 min","desc":"The base of every drink on the menu.",
-  "ing":[["18 g","Ground espresso"],["36 g","Liquid espresso out"]],
-  "steps":["Grind 18 g of coffee fine and dose into the portafilter.","Distribute and tamp level with firm, even pressure.","Lock in and start the shot right away.","Pull for 25–30 seconds until you reach 36 g in the cup."]},
- {"id":"latte","name":"Caffè Latte","cat":"hot","time":"3 min","desc":"Silky steamed milk over a double shot.",
-  "ing":[["36 g","Espresso (double)"],["240 ml","Whole milk"]],
-  "steps":["Pull a double shot into a 12 oz cup.","Steam 240 ml cold milk to about 60°C with a fine, glossy microfoam.","Swirl the milk, then pour steadily into the espresso.","Finish with a thin layer of foam or latte art."]},
- {"id":"cappuccino","name":"Cappuccino","cat":"hot","time":"3 min","desc":"Equal parts espresso, milk and thick foam.",
-  "ing":[["36 g","Espresso (double)"],["150 ml","Whole milk"]],
-  "steps":["Pull a double shot into a 6 oz cup.","Steam 150 ml milk with extra air for a thicker foam.","Pour so the cup ends up about one-third foam.","Serve right away."]},
- {"id":"iced-latte","name":"Iced Latte","cat":"iced","time":"2 min","desc":"Cold, creamy and quick to make.",
-  "ing":[["36 g","Espresso (double)"],["180 ml","Cold milk"],["150 g","Ice"]],
-  "steps":["Fill a 16 oz cup with ice.","Pour in the cold milk.","Pull a double shot and pour it over the milk.","Stir gently and serve."]},
- {"id":"iced-americano","name":"Iced Americano","cat":"iced","time":"2 min","desc":"Bold espresso lengthened with cold water.",
-  "ing":[["36 g","Espresso (double)"],["180 ml","Cold filtered water"],["150 g","Ice"]],
-  "steps":["Fill a 16 oz cup with ice and add the cold water.","Pull a double shot.","Pour the espresso over the water and ice.","Serve with a straw."]},
- {"id":"iced-caramel","name":"Iced Caramel Macchiato","cat":"iced","time":"3 min","desc":"Vanilla, milk and espresso with a caramel drizzle.",
-  "ing":[["15 ml","Vanilla syrup"],["180 ml","Cold milk"],["150 g","Ice"],["36 g","Espresso (double)"],["10 ml","Caramel sauce"]],
-  "steps":["Pump the vanilla syrup into the bottom of a 16 oz cup.","Add the cold milk, then fill with ice.","Pull a double shot and pour it slowly over the top.","Drizzle caramel in a crosshatch pattern."]}
+  {
+    "id": "latte",
+    "name": "Caffè Latte",
+    "cat": "hot",
+    "time": "3 min",
+    "desc": "Silky steamed milk over a double shot.",
+    "ing": [
+      [
+        "36 g",
+        "Espresso (double)"
+      ],
+      [
+        "240 ml",
+        "Whole milk"
+      ]
+    ],
+    "steps": [
+      "Pull a double shot into a 12 oz cup.",
+      "Steam 240 ml cold milk to about 60°C with a fine, glossy microfoam.",
+      "Swirl the milk, then pour steadily into the espresso.",
+      "Finish with a thin layer of foam or latte art."
+    ]
+  },
+  {
+    "id": "cappuccino",
+    "name": "Cappuccino",
+    "cat": "hot",
+    "time": "3 min",
+    "desc": "Equal parts espresso, milk and thick foam.",
+    "ing": [
+      [
+        "36 g",
+        "Espresso (double)"
+      ],
+      [
+        "150 ml",
+        "Whole milk"
+      ]
+    ],
+    "steps": [
+      "Pull a double shot into a 6 oz cup.",
+      "Steam 150 ml milk with extra air for a thicker foam.",
+      "Pour so the cup ends up about one-third foam.",
+      "Serve right away."
+    ]
+  },
+  {
+    "id": "espresso",
+    "name": "Espresso",
+    "cat": "hot",
+    "time": "1 min",
+    "desc": "The base of every drink on the menu.",
+    "ing": [
+      [
+        "18 g",
+        "Ground espresso"
+      ],
+      [
+        "36 g",
+        "Liquid espresso out"
+      ]
+    ],
+    "steps": [
+      "Grind 18 g of coffee fine and dose into the portafilter.",
+      "Distribute and tamp level with firm, even pressure.",
+      "Lock in and start the shot right away.",
+      "Pull for 25–30 seconds until you reach 36 g in the cup."
+    ]
+  },
+  {
+    "id": "iced-americano",
+    "name": "Iced Americano",
+    "cat": "iced",
+    "time": "2 min",
+    "desc": "Bold espresso lengthened with cold water.",
+    "ing": [
+      [
+        "36 g",
+        "Espresso (double)"
+      ],
+      [
+        "180 ml",
+        "Cold filtered water"
+      ],
+      [
+        "150 g",
+        "Ice"
+      ]
+    ],
+    "steps": [
+      "Fill a 16 oz cup with ice and add the cold water.",
+      "Pull a double shot.",
+      "Pour the espresso over the water and ice.",
+      "Serve with a straw."
+    ]
+  },
+  {
+    "id": "iced-caramel",
+    "name": "Iced Caramel Macchiato",
+    "cat": "iced",
+    "time": "3 min",
+    "desc": "Vanilla, milk and espresso with a caramel drizzle.",
+    "ing": [
+      [
+        "15 ml",
+        "Vanilla syrup"
+      ],
+      [
+        "180 ml",
+        "Cold milk"
+      ],
+      [
+        "150 g",
+        "Ice"
+      ],
+      [
+        "36 g",
+        "Espresso (double)"
+      ],
+      [
+        "10 ml",
+        "Caramel sauce"
+      ]
+    ],
+    "steps": [
+      "Add enough ice to the cup.",
+      "Add enough milk to the cup.",
+      "17grams of ground coffee beans.",
+      "Pressure press.",
+      "Insert the portafilter into the machine.",
+      "Select 2 shots.",
+      "Pump the caramel syrup into the decanter.",
+      "Pull a single shot and pour it into the decanter, then froth.",
+      "Pour the mixture over the top.",
+      "Add cold foam.",
+      "Add drizzle syrup."
+    ]
+  },
+  {
+    "id": "iced-latte",
+    "name": "Iced Latte",
+    "cat": "iced",
+    "time": "2 min",
+    "desc": "Cold, creamy and quick to make.",
+    "ing": [
+      [
+        "36 g",
+        "Espresso (double)"
+      ],
+      [
+        "180 ml",
+        "Cold milk"
+      ],
+      [
+        "150 g",
+        "Ice"
+      ]
+    ],
+    "steps": [
+      "Fill a 16 oz cup with ice.",
+      "Pour in the cold milk.",
+      "Pull a double shot and pour it over the milk.",
+      "Stir gently and serve."
+    ]
+  }
 ]
