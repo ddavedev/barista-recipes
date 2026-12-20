@@ -620,6 +620,41 @@
     ]
   },
   {
+    "id": "matcha-latte-mxvzur5k",
+    "name": "Matcha Latte",
+    "cat": "hot",
+    "time": "5 min",
+    "desc": "Earthy ceremonial-style matcha with steamed milk.",
+    "ing": [
+      [
+        "5 g",
+        "Matcha powder"
+      ],
+      [
+        "50 g",
+        "Hot water"
+      ],
+      [
+        "3 Pumps",
+        "Vanilla syrup"
+      ],
+      [
+        "Approximate",
+        "Steamed milk"
+      ]
+    ],
+    "steps": [
+      "Add 5 grams of matcha powder into the bowl.",
+      "Pump the vanilla syrup into the matcha.",
+      "Pour 50 grams of hot water into the bowl.",
+      "Froth until smooth and no lumps remain.",
+      "Steam enough milk until hot and smooth, then pour it into the cup.",
+      "Pour the matcha on top.",
+      "Top with milk foam.",
+      "Add matcha powder."
+    ]
+  },
+  {
     "id": "signature-chocolate-mxvy6gbi",
     "name": "Signature Chocolate",
     "cat": "iced",
