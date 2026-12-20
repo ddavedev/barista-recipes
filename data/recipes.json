@@ -791,6 +791,44 @@
     ]
   },
   {
+    "id": "spanish-latte-mxw01nfz",
+    "name": "Spanish Latte",
+    "cat": "hot",
+    "time": "3 min",
+    "desc": "Espresso and steamed milk sweetened with rich condensed milk and a touch of cinnamon.",
+    "ing": [
+      [
+        "25 g",
+        "Condensed milk"
+      ],
+      [
+        "17 g",
+        "Coffee Beans"
+      ],
+      [
+        "Approximate",
+        "Steamed milk"
+      ],
+      [
+        "Approximate",
+        "Cinnamon Ground"
+      ]
+    ],
+    "steps": [
+      "17 grams of ground coffee beans.",
+      "Pressure press.",
+      "Insert the portafilter into the machine.",
+      "Ask if 1 or 2 shots (default is 1 shot).",
+      "Pour the 25g condensed milk into the cup.",
+      "Add 1 splash of cinnamon ground.",
+      "Pour the espresso into the cup, then stir until dissolved.",
+      "Steam enough milk until hot and smooth.",
+      "Pour the steamed milk over the espresso.",
+      "Top with milk foam.",
+      "Add cinnamon ground."
+    ]
+  },
+  {
     "id": "strawberry-matcha-mxvyd9d6",
     "name": "Strawberry Matcha",
     "cat": "iced",
