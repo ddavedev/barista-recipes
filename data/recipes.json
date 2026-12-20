@@ -321,25 +321,29 @@
   },
   {
     "id": "latte",
-    "name": "Caffè Latte",
+    "name": "Cafe Latte",
     "cat": "hot",
     "time": "3 min",
-    "desc": "Silky steamed milk over a double shot.",
+    "desc": "Smooth espresso with steamed milk.",
     "ing": [
       [
-        "36 g",
-        "Espresso (double)"
+        "17 g",
+        "Coffee Beans"
       ],
       [
-        "240 ml",
-        "Whole milk"
+        "Approximate",
+        "Steamed milk"
       ]
     ],
     "steps": [
-      "Pull a double shot into a 12 oz cup.",
-      "Steam 240 ml cold milk to about 60°C with a fine, glossy microfoam.",
-      "Swirl the milk, then pour steadily into the espresso.",
-      "Finish with a thin layer of foam or latte art."
+      "17 grams of ground coffee beans.",
+      "Pressure press.",
+      "Insert the portafilter into the machine.",
+      "Select 2 shots.",
+      "Pour the espresso into the cup (Ask if one or two shots).",
+      "Steam enough milk until hot and smooth.",
+      "Pour the steamed milk over the espresso.",
+      "Top with milk foam."
     ]
   },
   {
