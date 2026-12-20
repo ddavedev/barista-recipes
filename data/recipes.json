@@ -97,30 +97,30 @@
   },
   {
     "id": "iced-caramel",
-    "name": "Iced Caramel Macchiato",
+    "name": "Iced Caramel Latte",
     "cat": "iced",
     "time": "3 min",
-    "desc": "Vanilla, milk and espresso with a caramel drizzle.",
+    "desc": "Caramel, milk and espresso with a caramel drizzle.",
     "ing": [
       [
-        "15 ml",
-        "Vanilla syrup"
+        "2 Pumps",
+        "Caramel syrup"
       ],
       [
-        "180 ml",
+        "15 ml",
+        "Caramel sauce"
+      ],
+      [
+        "17 g",
+        "Coffee Beans"
+      ],
+      [
+        "",
         "Cold milk"
       ],
       [
-        "150 g",
+        "",
         "Ice"
-      ],
-      [
-        "36 g",
-        "Espresso (double)"
-      ],
-      [
-        "10 ml",
-        "Caramel sauce"
       ]
     ],
     "steps": [
