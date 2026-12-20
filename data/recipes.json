@@ -704,6 +704,50 @@
     ]
   },
   {
+    "id": "signature-chocolate-mxvzw6rw",
+    "name": "Signature Chocolate",
+    "cat": "hot",
+    "time": "5 min",
+    "desc": "Rich, creamy chocolate with steamed milk, foam and a chocolate drizzle.",
+    "ing": [
+      [
+        "2 pumps",
+        "Hazelnut Syrup"
+      ],
+      [
+        "15 g",
+        "Chocolate sauce"
+      ],
+      [
+        "2 scoops",
+        "Cocoa Powder"
+      ],
+      [
+        "30 g",
+        "Hot Water"
+      ],
+      [
+        "70 g",
+        "Lukewarm Water"
+      ],
+      [
+        "Approximate",
+        "Steamed milk"
+      ]
+    ],
+    "steps": [
+      "Pour the 15g chocolate sauce into the bowl.",
+      "Add 2 pumps of Hazelnut syrup.",
+      "Add 2 scoops of cocoa powder.",
+      "Pour 30g of hot water, then froth until well mixed.",
+      "Pour 70g of lukewarm water, then froth again.",
+      "Pour the mixture into the cup.",
+      "Steam enough milk until hot and smooth (less than usual, as there's 100g of chocolate mixture), then pour it into the cup.",
+      "Top with milk foam.",
+      "Add chocolate sauce drizzle."
+    ]
+  },
+  {
     "id": "spanish-latte-mxvwwgly",
     "name": "Spanish Latte",
     "cat": "iced",
