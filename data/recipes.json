@@ -947,5 +947,42 @@
       "Pour the mixture over the top.",
       "Add cold foam"
     ]
+  },
+  {
+    "id": "vanilla-latte-mxw051uf",
+    "name": "Vanilla Latte",
+    "cat": "hot",
+    "time": "3 min",
+    "desc": "Espresso and steamed milk sweetened with creamy vanilla.",
+    "ing": [
+      [
+        "2 Pumps",
+        "Vanilla syrup"
+      ],
+      [
+        "15 g",
+        "White Chocolate Syrup"
+      ],
+      [
+        "17 g",
+        "Coffee Beans"
+      ],
+      [
+        "Approximate",
+        "Steamed milk"
+      ]
+    ],
+    "steps": [
+      "17 grams of ground coffee beans.",
+      "Pressure press.",
+      "Insert the portafilter into the machine.",
+      "Select 2 shots.",
+      "Pump the vanilla syrup into the cup.",
+      "Add 15g of white chocolate syrup.",
+      "Pour the espresso into the cup, then stir.",
+      "Steam enough milk until hot and smooth.",
+      "Pour the steamed milk over the espresso.",
+      "Top with milk foam."
+    ]
   }
 ]
