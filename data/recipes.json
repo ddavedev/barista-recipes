@@ -397,6 +397,55 @@
     ]
   },
   {
+    "id": "signature-chocolate-mxvy6gbi",
+    "name": "Signature Chocolate",
+    "cat": "iced",
+    "time": "4 mins",
+    "desc": "Rich, creamy chocolate with cold milk, foam and a chocolate drizzle.",
+    "ing": [
+      [
+        "2 pumps",
+        "Hazelnut Syrup"
+      ],
+      [
+        "15 g",
+        "Chocolate sauce"
+      ],
+      [
+        "2 scoops",
+        "Cocoa Powder"
+      ],
+      [
+        "30 g",
+        "Hot Water"
+      ],
+      [
+        "70 g",
+        "Lukewarm Water"
+      ],
+      [
+        "Approximate",
+        "Cold milk"
+      ],
+      [
+        "Approximate",
+        "Ice"
+      ]
+    ],
+    "steps": [
+      "Add enough ice to the cup.",
+      "Add enough milk to the cup (less than usual, as there's 100g of chocolate mixture)",
+      "Pour the 15g chocolate sauce into the decanter.",
+      "Add 2 pumps of Hazelnut syrup.",
+      "Add 2 scoops of cocoa powder.",
+      "Pour 30g of hot water, then froth until well mixed.",
+      "Pour 70g of lukewarm water, then froth again.",
+      "Pour the mixture into the cup.",
+      "Add cold foam.",
+      "Add chocolate sauce drizzle."
+    ]
+  },
+  {
     "id": "spanish-latte-mxvwwgly",
     "name": "Spanish Latte",
     "cat": "iced",
