@@ -873,6 +873,40 @@
     ]
   },
   {
+    "id": "strawberry-matcha-mxw0348u",
+    "name": "Strawberry Matcha",
+    "cat": "hot",
+    "time": "5 min",
+    "desc": "Sweet strawberry puree with steamed milk and earthy matcha.",
+    "ing": [
+      [
+        "5 g",
+        "Matcha powder"
+      ],
+      [
+        "50 g",
+        "Hot water"
+      ],
+      [
+        "Approximate",
+        "Strawberry puree"
+      ],
+      [
+        "Approximate",
+        "Steamed milk"
+      ]
+    ],
+    "steps": [
+      "Pour the strawberry puree into the bottom of the cup.",
+      "Steam enough milk until hot and smooth, then pour it into the cup.",
+      "Add 5 grams of matcha powder into the bowl.",
+      "Pour in 50 grams of hot water, then froth until no lumps remain.",
+      "Pour the matcha slowly over the top.",
+      "Top with milk foam.",
+      "Add matcha powder on top."
+    ]
+  },
+  {
     "id": "vanilla-latte-mxvwdjb4",
     "name": "Vanilla Latte",
     "cat": "iced",
