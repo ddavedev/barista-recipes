@@ -237,7 +237,16 @@
       ]
     ],
     "steps": [
-      "s"
+      "sAdd enough ice to the cup.",
+      "Add enough milk to the cup.",
+      "Add 3 grams of houjicha powder into the bowl.",
+      "Pump the vanilla syrup into the houjicha.",
+      "Pour 25 grams of hot water into the cup, then froth.",
+      "Pour 25 grams of lukewarm water into the cup, then froth.",
+      "Froth until smooth and no lumps remain.",
+      "Pour the houjicha on top.",
+      "Add cold foam.",
+      "Add houjicha powder."
     ]
   },
   {
