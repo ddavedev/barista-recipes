@@ -347,6 +347,43 @@
     ]
   },
   {
+    "id": "caramel-latte-mxvzpc3k",
+    "name": "Caramel Latte",
+    "cat": "hot",
+    "time": "5 min",
+    "desc": "Caramel, steamed milk and espresso with a caramel drizzle.",
+    "ing": [
+      [
+        "2 Pumps",
+        "Caramel syrup"
+      ],
+      [
+        "15 ml",
+        "Caramel sauce"
+      ],
+      [
+        "17 g",
+        "Coffee Beans"
+      ],
+      [
+        "Approximate",
+        "Steamed milk"
+      ]
+    ],
+    "steps": [
+      "17 grams of ground coffee beans.",
+      "Pressure press.",
+      "Insert the portafilter into the machine.",
+      "Select 2 shots.",
+      "Pump the caramel syrup into the cup.",
+      "Pull a single shot and pour it into the cup, then stir.",
+      "Steam enough milk until hot and smooth.",
+      "Pour the steamed milk over the espresso.",
+      "Top with milk foam.",
+      "Add drizzle syrup."
+    ]
+  },
+  {
     "id": "hazelnut-latte-mxvwqcgy",
     "name": "Hazelnut Latte",
     "cat": "iced",
