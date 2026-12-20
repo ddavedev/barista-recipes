@@ -255,6 +255,49 @@
     ]
   },
   {
+    "id": "spanish-latte-mxvwwgly",
+    "name": "Spanish Latte",
+    "cat": "iced",
+    "time": "5 mins",
+    "desc": "Espresso and milk sweetened with rich condensed milk and touch of cinnamon.",
+    "ing": [
+      [
+        "25 g",
+        "Condensed milk"
+      ],
+      [
+        "17 g",
+        "Coffee Beans"
+      ],
+      [
+        "Approximate",
+        "Cold milk"
+      ],
+      [
+        "Approximate",
+        "Ice"
+      ],
+      [
+        "Approximate",
+        "Cinnamon Ground"
+      ]
+    ],
+    "steps": [
+      "Add enough ice to the cup.",
+      "Add enough milk to the cup.",
+      "17grams of ground coffee beans.",
+      "Pressure press.",
+      "Insert the portafilter into the machine.",
+      "Ask if 1 or 2 shots (default is 1 shot).",
+      "Pour the 25g condensed milk into the decanter.",
+      "Add 1 splash of cinnamon ground.",
+      "Pour the espresso into the decanter, then froth until dissolved.",
+      "Pour the mixture over the top.",
+      "Add cold foam.",
+      "Add cinnamon ground."
+    ]
+  },
+  {
     "id": "vanilla-latte-mxvwdjb4",
     "name": "Vanilla Latte",
     "cat": "iced",
