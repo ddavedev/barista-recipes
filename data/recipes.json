@@ -76,23 +76,26 @@
     "desc": "Bold espresso lengthened with cold water.",
     "ing": [
       [
-        "36 g",
-        "Espresso (double)"
+        "17 g",
+        "Coffee Beans"
       ],
       [
-        "180 ml",
-        "Cold filtered water"
+        "Approximate",
+        "Cold water"
       ],
       [
-        "150 g",
+        "Approximate",
         "Ice"
       ]
     ],
     "steps": [
-      "Fill a 16 oz cup with ice and add the cold water.",
-      "Pull a double shot.",
-      "Pour the espresso over the water and ice.",
-      "Serve with a straw."
+      "Add enough ice to the cup.",
+      "Add enough cold water to the cup.",
+      "17grams of ground coffee beans.",
+      "Pressure press.",
+      "Insert the portafilter into the machine.",
+      "Select 2 shots.",
+      "Pour the espresso over the top (Ask if one shot or two)."
     ]
   },
   {
