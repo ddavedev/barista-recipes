@@ -426,43 +426,6 @@
     ]
   },
   {
-    "id": "hazelnut-latte-mxvzrbfk",
-    "name": "Hazelnut Latte",
-    "cat": "hot",
-    "time": "5 min",
-    "desc": "Espresso and steamed milk with a sweet, nutty hazelnut flavor.",
-    "ing": [
-      [
-        "2 Pumps",
-        "Hazelnut syrup"
-      ],
-      [
-        "10 g",
-        "Chocolate sauce"
-      ],
-      [
-        "17 g",
-        "Coffee Beans"
-      ],
-      [
-        "Approximate",
-        "Steamed milk"
-      ]
-    ],
-    "steps": [
-      "17 grams of ground coffee beans.",
-      "Pressure press.",
-      "Insert the portafilter into the machine.",
-      "Ask if 1 or 2 shots (default is 1 shot).",
-      "Pump the hazelnut syrup into the cup.",
-      "Add 10g of Chocolate sauce.",
-      "Pour the espresso into the cup, then stir.",
-      "Steam enough milk until hot and smooth.",
-      "Pour the steamed milk over the espresso.",
-      "Top with milk foam."
-    ]
-  },
-  {
     "id": "houjicha-latte-mxvx7sk7",
     "name": "Houjicha Latte",
     "cat": "iced",
@@ -500,6 +463,42 @@
       "Froth until smooth and no lumps remain.",
       "Pour the houjicha on top.",
       "Add cold foam.",
+      "Add houjicha powder."
+    ]
+  },
+  {
+    "id": "houjicha-latte-mxvzt7xk",
+    "name": "Houjicha Latte",
+    "cat": "hot",
+    "time": "5 min",
+    "desc": "Roasted Japanese green tea with a toasty, nutty flavor and steamed milk.",
+    "ing": [
+      [
+        "3 g",
+        "Houjicha powder"
+      ],
+      [
+        "50 g",
+        "Hot water"
+      ],
+      [
+        "3 Pump",
+        "Vanilla syrup"
+      ],
+      [
+        "Approximate",
+        "Steamed milk"
+      ]
+    ],
+    "steps": [
+      "Add 3 grams of houjicha powder into the bowl.",
+      "Pump the vanilla syrup into the houjicha.",
+      "Pour 25 grams of hot water into the bowl, then froth.",
+      "Pour 25 grams of lukewarm water into the bowl, then froth.",
+      "Froth until smooth and no lumps remain.",
+      "Steam enough milk until hot and smooth, then pour it into the cup.",
+      "Pour the houjicha on top.",
+      "Top with milk foam.",
       "Add houjicha powder."
     ]
   },
