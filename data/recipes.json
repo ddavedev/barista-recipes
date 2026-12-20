@@ -169,5 +169,47 @@
       "Add cold foam.",
       "Add drizzle syrup."
     ]
+  },
+  {
+    "id": "vanilla-latte-mxvwdjb4",
+    "name": "Vanilla Latte",
+    "cat": "iced",
+    "time": "3 mins",
+    "desc": "Espresso and milk sweetened with creamy vanilla.",
+    "ing": [
+      [
+        "2 Pumps",
+        "Vanilla syrup"
+      ],
+      [
+        "15 g",
+        "White Chocolate Syrup"
+      ],
+      [
+        "17 g",
+        "Coffee Beans"
+      ],
+      [
+        "Approximate",
+        "Cold milk"
+      ],
+      [
+        "Approximate",
+        "Ice"
+      ]
+    ],
+    "steps": [
+      "Add enough ice to the cup.",
+      "Add enough milk to the cup.",
+      "17grams of ground coffee beans.",
+      "Pressure press.",
+      "Insert the portafilter into the machine.",
+      "Select 2 shots.",
+      "Pump the vanilla syrup into the decanter.",
+      "Add 15g of white chocolate syrup.",
+      "Pour the espresso into the decanter, then froth.",
+      "Pour the mixture over the top.",
+      "Add cold foam"
+    ]
   }
 ]
