@@ -98,6 +98,36 @@
     ]
   },
   {
+    "id": "iced-latte",
+    "name": "Cafe Latte",
+    "cat": "iced",
+    "time": "2 min",
+    "desc": "Smooth espresso with cold milk over ice.",
+    "ing": [
+      [
+        "17 g",
+        "Coffee Beans"
+      ],
+      [
+        "Approximate",
+        "Cold milk"
+      ],
+      [
+        "Approximate",
+        "Ice"
+      ]
+    ],
+    "steps": [
+      "Add enough ice to the cup.",
+      "Add enough milk to the cup.",
+      "17grams of ground coffee beans.",
+      "Pressure press.",
+      "Insert the portafilter into the machine.",
+      "Select 2 shots.",
+      "Pour the espresso over the top (Ask if one or two shots)."
+    ]
+  },
+  {
     "id": "latte",
     "name": "Caffè Latte",
     "cat": "hot",
@@ -277,36 +307,6 @@
       "Insert the portafilter into the machine.",
       "Select 2 shots.",
       "Pour the espresso over the top (Ask if one shot or two)."
-    ]
-  },
-  {
-    "id": "iced-latte",
-    "name": "Iced Cafe Latte",
-    "cat": "iced",
-    "time": "2 min",
-    "desc": "Smooth espresso with cold milk over ice.",
-    "ing": [
-      [
-        "17 g",
-        "Coffee Beans"
-      ],
-      [
-        "Approximate",
-        "Cold milk"
-      ],
-      [
-        "Approximate",
-        "Ice"
-      ]
-    ],
-    "steps": [
-      "Add enough ice to the cup.",
-      "Add enough milk to the cup.",
-      "17grams of ground coffee beans.",
-      "Pressure press.",
-      "Insert the portafilter into the machine.",
-      "Select 2 shots.",
-      "Pour the espresso over the top (Ask if one or two shots)."
     ]
   },
   {
