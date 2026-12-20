@@ -25,6 +25,58 @@
     ]
   },
   {
+    "id": "cappuccino",
+    "name": "Biscoff latte",
+    "cat": "hot",
+    "time": "5 min",
+    "desc": "Espresso and steamed milk with creamy caramelized Biscoff cookie flavor.",
+    "ing": [
+      [
+        "1 scoop",
+        "Biscoff spread"
+      ],
+      [
+        "10 g",
+        "Biscoff sauce"
+      ],
+      [
+        "10 g",
+        "Condensed Milk"
+      ],
+      [
+        "17 g",
+        "Coffee Beans"
+      ],
+      [
+        "1 pc",
+        "Biscoff cookie (topping)"
+      ],
+      [
+        "Approximate",
+        "Steamed milk"
+      ],
+      [
+        "Approximate",
+        "Cinnamon Ground"
+      ]
+    ],
+    "steps": [
+      "17 grams of ground coffee beans.",
+      "Pressure press.",
+      "Insert the portafilter into the machine.",
+      "Ask if 1 or 2 shots (default is 1 shot).",
+      "Add the Biscoff spread into the decanter.",
+      "Add the Biscoff sauce into the decanter.",
+      "Add the condensed milk into the cup.",
+      "Add 1 splash of Cinnamon ground.",
+      "Pour the espresso into the cup, then stir until smooth.",
+      "Steam enough milk until hot and smooth.",
+      "Pour the steamed milk over the espresso.",
+      "Top with milk foam.",
+      "Top with crushed Biscoff cookie."
+    ]
+  },
+  {
     "id": "biscoff-latte-mxvx2fas",
     "name": "Biscoff Latte",
     "cat": "iced",
@@ -217,29 +269,6 @@
       "Steam 240 ml cold milk to about 60°C with a fine, glossy microfoam.",
       "Swirl the milk, then pour steadily into the espresso.",
       "Finish with a thin layer of foam or latte art."
-    ]
-  },
-  {
-    "id": "cappuccino",
-    "name": "Cappuccino",
-    "cat": "hot",
-    "time": "3 min",
-    "desc": "Equal parts espresso, milk and thick foam.",
-    "ing": [
-      [
-        "36 g",
-        "Espresso (double)"
-      ],
-      [
-        "150 ml",
-        "Whole milk"
-      ]
-    ],
-    "steps": [
-      "Pull a double shot into a 6 oz cup.",
-      "Steam 150 ml milk with extra air for a thicker foam.",
-      "Pour so the cup ends up about one-third foam.",
-      "Serve right away."
     ]
   },
   {
