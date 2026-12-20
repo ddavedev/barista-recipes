@@ -311,6 +311,51 @@
     ]
   },
   {
+    "id": "matcha-latte-mxvx6hu9",
+    "name": "Matcha Latte",
+    "cat": "iced",
+    "time": "5 mins",
+    "desc": "Earthy ceremonial-style matcha with cold milk.",
+    "ing": [
+      [
+        "5 g",
+        "Matcha powder"
+      ],
+      [
+        "25 g",
+        "Hot water"
+      ],
+      [
+        "25 g",
+        "Lukewarm water"
+      ],
+      [
+        "3 Pumps",
+        "Vanilla syrup"
+      ],
+      [
+        "Approximate",
+        "Cold milk"
+      ],
+      [
+        "Approximate",
+        "Ice"
+      ]
+    ],
+    "steps": [
+      "Add enough ice to the cup.",
+      "Add enough milk to the cup.",
+      "Add 4 grams of matcha powder into the bowl.",
+      "Pump the vanilla syrup into the matcha.",
+      "Pour 25 grams of hot water into the cup, then froth.",
+      "Pour 25 grams of lukewarm water into the cup, then froth.",
+      "Froth until smooth and no lumps remain.",
+      "Pour the matcha on top.",
+      "Add cold foam.",
+      "Add matcha powder."
+    ]
+  },
+  {
     "id": "spanish-latte-mxvwwgly",
     "name": "Spanish Latte",
     "cat": "iced",
