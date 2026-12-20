@@ -209,6 +209,38 @@
     ]
   },
   {
+    "id": "houjicha-latte-mxvx7sk7",
+    "name": "Houjicha Latte",
+    "cat": "iced",
+    "time": "5 mins",
+    "desc": "Roasted Japanese green tea with a toasty, nutty flavor and cold milk.",
+    "ing": [
+      [
+        "3 g",
+        "Houjicha powder"
+      ],
+      [
+        "50 g",
+        "Hot water"
+      ],
+      [
+        "3 Pump",
+        "Vanilla syrup"
+      ],
+      [
+        "Approximate",
+        "Cold milk"
+      ],
+      [
+        "Approximate",
+        "Ice"
+      ]
+    ],
+    "steps": [
+      "s"
+    ]
+  },
+  {
     "id": "iced-americano",
     "name": "Iced Americano",
     "cat": "iced",
