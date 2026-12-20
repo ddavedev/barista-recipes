@@ -177,6 +177,40 @@
     ]
   },
   {
+    "id": "blueberry-matcha-mxvzgxa6",
+    "name": "Blueberry Matcha",
+    "cat": "hot",
+    "time": "5 mins",
+    "desc": "Fruity blueberry puree with steamed milk and earthy matcha.",
+    "ing": [
+      [
+        "5 g",
+        "Matcha powder"
+      ],
+      [
+        "50 g",
+        "Hot water"
+      ],
+      [
+        "Approximate",
+        "Blueberry puree"
+      ],
+      [
+        "Approximate",
+        "Steamed milk"
+      ]
+    ],
+    "steps": [
+      "Pour the Blueberry puree into the bottom of the cup.",
+      "Steam enough milk until hot and smooth, then pour it into the cup.",
+      "Add 5 grams of matcha powder into the bowl.",
+      "Pour in 50 grams of hot water, then froth until no lumps remain.",
+      "Pour in the matcha slowly over the top.",
+      "Top with milk foam.",
+      "Add matcha powder on top."
+    ]
+  },
+  {
     "id": "butterscotch-latte-mxvwrzgk",
     "name": "Butterscotch Latte",
     "cat": "iced",
